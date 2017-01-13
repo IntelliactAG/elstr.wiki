@@ -1,6 +1,6 @@
 # CONFIGURATION
 
-## Configuration of PHP
+## PHP
 
 Required Extensions
 
@@ -30,7 +30,7 @@ session.save_path = "C:/sessions"
 session.gc_maxlifetime = 864000
 ```
 
-## Configuration of Appache HTTP-Server
+## Appache HTTP-Server
 
 ### Required Modules
 
