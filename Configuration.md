@@ -229,7 +229,7 @@ sso.ELSTR_Sso_Adapter_Ntlm.server.0.accountCanonicalForm  = 4
 sso.ELSTR_Sso_Adapter_Ntlm.server.0.baseDn    = "dc=intelliact-net,dc=local"
 ```
 
-##### If IE blocks the server
+### If IE blocks the server
 
 Add the following lines below  mime_module configuration
 
