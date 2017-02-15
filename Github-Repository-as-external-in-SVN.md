@@ -1,5 +1,3 @@
-# Github Repository as external in SVN
-
 **This chapter contains a step by step manual to include a github repository as an svn external**
 
 ## Get Github URL
