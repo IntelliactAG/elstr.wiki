@@ -11,6 +11,9 @@ There're 2 ways of compiling the project:
 Webpack watches the project files and compile them in the public 'dev' folder.
 By default elstr-php takes the generated scripts from the 'public/app.dev/dev' folder.
 
+By default all the Elstr projects work this way.
+
+
 ### grunt dev_live
 A node server is created that watches and serves the files in the specified port.
 Shares the same webpack configuration port can be changed if needed.
