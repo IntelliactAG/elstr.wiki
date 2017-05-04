@@ -1,12 +1,12 @@
 # INSTALLATION
 
-## Required Modules
+## Required Components
 
-* HTTP-Server (Apache: Ver. >= 2.2)
+* HTTP-Server Apache: Ver. >= 2.2
 * PHP: Ver. >= 5.2
-* Datenbank (MySql: Ver. >= 5)
+* Datenbank MySql: Ver. >= 5
 
-On production sited we recommend to install a manual installation of the required modules.
+On production sites we recommend to install a manual installation of the required modules.
 
 ### Best Practice
 
