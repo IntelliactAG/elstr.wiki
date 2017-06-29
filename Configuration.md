@@ -122,6 +122,7 @@ ExpiresByType image/png "access plus 10 years"
 ExpiresByType image/gif "access plus 10 years"
 ExpiresByType image/jpeg "access plus 10 years"
 ExpiresByType image/x-icon "access plus 10 years"
+ExpiresByType image/svg+xml "access plus 10 years"
 ```
 
 ### Configuration for Deflate
