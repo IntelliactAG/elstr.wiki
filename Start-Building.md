@@ -97,7 +97,7 @@ Update your subversion repository. All external libraries shoud be added now.
 
 Copy the config files and modify the values. Add the new config files to the svn ignore list.
 
-* `application/configs/config.ini.dis`t -> `application/configs/config.ini`
+* `application/configs/config.ini.dist` -> `application/configs/config.ini`
 * `application/configs/versions.config.php.dist` -> `application/configs/versions.config.php`
 
 Create a database (check credentials in the ini file)
