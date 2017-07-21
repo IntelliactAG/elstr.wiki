@@ -1,6 +1,6 @@
 # INSTALLATION
 
-#3# Minimal required components
+### Minimal required components
 
 * HTTP-Server Apache: Ver. >= 2.2
 * PHP: Ver. >= 5.2
