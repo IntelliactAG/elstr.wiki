@@ -14,4 +14,4 @@ This picture shows why the "trunk" path is required in SVN
 
 ## Check folder settings
 
-![](http://imgur.com/Xbhfotx.png)
+![](https://ibb.co/mAn7HQ)
