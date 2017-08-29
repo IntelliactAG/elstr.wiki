@@ -14,4 +14,4 @@ This picture shows why the "trunk" path is required in SVN
 
 ## Check folder settings
 
-![](https://ibb.co/mAn7HQ)
+![](https://image.ibb.co/hnROrk/2017_08_29_14_04_45_C_wamp_www_elstrcustomerresearch_phplib_elstr_svn_externals_Tortoise_SVN.png)
