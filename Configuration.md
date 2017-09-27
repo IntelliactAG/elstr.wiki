@@ -34,7 +34,7 @@ session.gc_maxlifetime = 864000
 
 ### Required Modules
 
-* php5
+* php5 or php7
 * mod_rewrite
 * mod_expires
 * mod_deflate
