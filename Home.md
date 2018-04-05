@@ -1,2 +1,1 @@
-# Elstr 3.0 
-
+The documentation has been [moved](https://intelliact.beanstalkapp.com/elstr/browse/doc).
