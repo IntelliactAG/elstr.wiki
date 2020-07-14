@@ -1,1 +1,1 @@
-The documentation has been [moved](https://intelliact.beanstalkapp.com/elstr/browse/doc).
+The documentation has been [moved](https://intelliact.beanstalkapp.com/elstr-doc/browse/git).
